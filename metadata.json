@@ -1,0 +1,5 @@
+{
+  "name": "Rupee RetroCalc",
+  "description": "A historical currency converter that calculates the purchasing power of today's Indian Rupee back to the 1900s, powered by historical inflation data and Gemini AI for economic context.",
+  "requestFramePermissions": []
+}
